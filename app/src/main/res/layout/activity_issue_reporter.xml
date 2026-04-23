@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report Facility Issue"
+        android:textColor="#152873"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <ImageView
+        android:id="@+id/iv_issue_photo"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@android:drawable/ic_menu_camera"
+        android:background="#E0E0E0"
+        android:scaleType="centerInside"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_capture_photo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Capture Photo"
+        android:backgroundTint="#152873"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/et_issue_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Describe issue and enter room number\n(e.g., Broken chair in Room 304)"
+        android:lines="4"
+        android:gravity="top"
+        android:padding="12dp"
+        android:background="#FFFFFF"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btn_submit_issue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Submit Issue Report"
+        android:backgroundTint="#152873"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

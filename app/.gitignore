@@ -1,0 +1,24 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Android Studio Local Files
+.idea/
+*.iml
+*.iws
+.DS_Store
+
+# Mac OS files (if you are on a Mac)
+.DS_Store
+
+# Firebase Keys (CRITICAL)
+app/google-services.json

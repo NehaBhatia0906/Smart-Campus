@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_blue">#1A237E</color>
+    <color name="primary_light">#283593</color>
+    <color name="background_gray">#F9FAFB</color>
+    <color name="text_gray">#708090</color>
+    <color name="text_blue_light">#BBDEFB</color>
+
+    <color name="safe_green">#10B981</color>
+    <color name="warning_yellow">#F59E0B</color>
+    <color name="critical_red">#EF4444</color>
+    <color name="exam_bg">#FACC15</color> </resources>
